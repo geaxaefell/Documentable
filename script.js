@@ -4,8 +4,6 @@ const canvas = document.querySelector("canvas");
 const buffer = document.createElement("canvas");
 canvas.width = buffer.width = window.innerWidth;
 canvas.height = buffer.height = window.innerHeight;
-buffer.width = canvas.width;
-buffer.height = canvas.height;
 const bctx = buffer.getContext("2d");
 const ctx = canvas.getContext("2d");
 bctx.strokeStyle = ["crimson", "red", "orange", "yellow", "green", "blue", "purple", "brown"][Math.floor(Math.random() * 8)];
