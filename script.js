@@ -1,9 +1,4 @@
-/*
- * Copyright (c) 2026 geaxaefell
- *
- * Licensed under the MIT License.
- * See LICENSE for details.
- */
+// Script licensed under MIT license, check repository(https://github.com/geaxaefell/Documentable/) to see details in LICENSE file
 let vertices = +(new URLSearchParams(window.location.search).get("v") ?? Math.floor(Math.random() * 7)+1);
 const canvas = document.querySelector("canvas");
 const buffer = document.createElement("canvas");
