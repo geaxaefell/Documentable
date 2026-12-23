@@ -2,6 +2,8 @@
 let vertices = +(new URLSearchParams(window.location.search).get("v") ?? Math.floor(Math.random() * 7)+1);
 const canvas = document.querySelector("canvas");
 const buffer = document.createElement("canvas");
+canvas.width = buffer.width = window.innerWidth;
+canvas.height = buffer.height = window.innerHeight;
 buffer.width = canvas.width;
 buffer.height = canvas.height;
 const bctx = buffer.getContext("2d");
